@@ -122,7 +122,8 @@ function Login() {
           '>
           Login
         </button>
-       <h2>Twinkle Changes</h2>
+       <h2>Changes by twinkle</h2>
+       <h3> updated </h3>
         <p className='mt-4 text-center'>
           Don&apos;t have an account?
           <Link to='/signup' className='text-cyan-400 ml-2'>
